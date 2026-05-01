@@ -1,0 +1,11 @@
+INSERT INTO role (name)
+VALUES
+  ('SUPER_ADMIN'),
+  ('ADMIN'),
+  ('TEACHER'),
+  ('STUDENT'),
+  ('FINANCIAL'),
+  ('SECRETARY'),
+  ('ENTRERPRISE')
+ON CONFLICT (name) DO NOTHING;
+
